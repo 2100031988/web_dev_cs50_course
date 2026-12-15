@@ -1,0 +1,5 @@
+You can follow this link to see the notes form the git and github pages
+
+https://cs50.harvard.edu/web/notes/1/
+
+-- Additionally see the notes that I have preapred
